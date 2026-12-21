@@ -326,25 +326,25 @@ Mari pasang layar dan arungi ombak menuju masa depan terbaik. 🚀
     {
       division: "Divisi Talkshow (Kelas 10 & 11)",
       name: "Kak Haryoso",
-      phoneLabel: "Silakan sesuaikan nomor di data.js",
+      phoneLabel: "Chat Kak Hanif Haryoso",
       waUrl: "https://wa.me/6282125134071?text=Assalamu%27alaikum%20Kak%20Haryoso%2C%20saya%20ingin%20bertanya%20seputar%20sesi%20Talkshow%20Exposure%207.0."
     },
     {
       division: "Divisi Talkshow (Kelas 10 & 11)",
       name: "Kak Ichak",
-      phoneLabel: "Silakan sesuaikan nomor di data.js",
+      phoneLabel: "Chat Kak Ichak",
       waUrl: "https://wa.me/6285173290173?text=Assalamu%27alaikum%20Kak%20Ichak%2C%20saya%20ingin%20bertanya%20seputar%20sesi%20Talkshow%20Exposure%207.0."
     },
     {
       division: "Divisi FGD (Kelas 12)",
       name: "Kak Amjad",
-      phoneLabel: "Silakan sesuaikan nomor di data.js",
+      phoneLabel: "Chat Kak Amjad",
       waUrl: "https://wa.me/6281249700064?text=Assalamu%27alaikum%20Kak%20Amjad%2C%20saya%20ingin%20bertanya%20seputar%20sesi%20FGD%20Exposure%207.0."
     },
     {
       division: "Divisi FGD (Kelas 12)",
       name: "Kak Aul",
-      phoneLabel: "Silakan sesuaikan nomor di data.js",
+      phoneLabel: "Chat Kak Aul",
       waUrl: "https://wa.me/6281229416530?text=Assalamu%27alaikum%20Kak%20Aul%2C%20saya%20ingin%20bertanya%20seputar%20sesi%20FGD%20Exposure%207.0."
     }
   ]
