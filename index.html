@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exposure 7.0 — Set the Sail, Ride the Wave</title>
+  <link rel="icon" type="image/png" href="assets/EXPO-kotak.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= INTRO / SPLASH SCREEN ================= -->
+  <div id="intro-screen" class="intro-screen" aria-label="Layar Pembuka Exposure 7.0">
+    <div class="caustics"></div>
+    <div class="bubbles" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="intro-content">
+      <div id="intro-trigger" class="intro-trigger">
+        <p class="intro-badge">IKABEQI SRAGEN PRESENTS</p>
+        <button id="expo-btn" class="expo-btn" type="button" aria-label="Masuk ke website Exposure 7.0">
+          <img src="assets/EXPO-kotak.png" alt="Logo Exposure 7.0" class="expo-btn-img" />
+          <span class="expo-btn-label">EXPO</span>
+        </button>
+        <p class="intro-hint">Klik tombol EXPO untuk mulai berlayar</p>
+      </div>
+
+      <div id="intro-slogan" class="intro-slogan" aria-hidden="true">
+        <img src="assets/logo-expo-landscape.png" alt="Exposure 7.0" class="slogan-logo" />
+        <h1 class="slogan-text">Set the Sail, Ride the Wave</h1>
+        <p class="slogan-sub">25–26 Januari 2027 • Pesantren Baitul Qur'an Sragen</p>
+      </div>
+    </div>
+
+    <!-- Animated SVG waves inside intro -->
+    <div class="intro-waves" aria-hidden="true">
+      <svg viewBox="0 0 1440 160" preserveAspectRatio="none">
+        <path class="wave-layer wave-back" d="M0,96L60,101.3C120,107,240,117,360,112C480,107,600,85,720,85.3C840,85,960,107,1080,117.3C1200,128,1320,128,1380,128L1440,128L1440,160L0,160Z"></path>
+        <path class="wave-layer wave-front" d="M0,128L80,122.7C160,117,320,107,480,112C640,117,800,139,960,138.7C1120,139,1280,117,1360,106.7L1440,96L1440,160L0,160Z"></path>
+      </svg>
+    </div>
+  </div>
+
+  <!-- ================= NAVBAR STICKY ================= -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-container">
+      <a href="#beranda" class="nav-brand">
+        <img src="assets/EXPO-kotak.png" alt="Exposure 7.0" class="nav-logo" />
+        <span>Exposure <strong>7.0</strong></span>
+      </a>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="nav-menu" class="nav-menu">
+        <a href="#beranda">Beranda</a>
+        <a href="#rundown">Rundown</a>
+        <a href="#alur">Alur & Twibbon</a>
+        <a href="#kampus">Kampus & Fakultas</a>
+        <a href="#aturan">Aturan</a>
+        <a href="#kontak">Kontak CP</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main>
+
+    <!-- 1. HERO SECTION -->
+    <section id="beranda" class="hero">
+      <div class="ocean-decor" aria-hidden="true">
+        <div class="fish fish-1">🐟</div>
+        <div class="fish fish-2">🐠</div>
+        <div class="fish fish-3">🐟</div>
+        <div class="hero-bubbles">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <div class="hero-logos">
+            <img src="assets/logo-expo-landscape.png" alt="Exposure 7.0" class="hero-main-logo" />
+            <img src="assets/ika-beqi.png" alt="IKABEQI Sragen" class="hero-partner-logo" />
+          </div>
+          <span class="pill-tag">Panduan Resmi Peserta</span>
+          <h1 class="hero-title">Set the Sail,<br /><span>Ride the Wave</span></h1>
+          <p class="hero-desc">
+            Seminar dan Expo Sukses Kampus oleh Ikatan Keluarga Alumni Baitul Qur'an (IKABEQI) Sragen untuk siswa kelas X, XI, dan XII menuju dunia perkuliahan.
+          </p>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-icon">📅</span>
+              <div>
+                <strong>25–26 Januari 2027</strong>
+                <small>Senin (Ikhwan) & Selasa (Akhwat)</small>
+              </div>
+            </div>
+            <div class="meta-item">
+              <span class="meta-icon">📍</span>
+              <div>
+                <strong>GOR Darul Aitam</strong>
+                <small>& Ruang Kelas Pesantren Baitul Qur'an</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="https://forms.gle/96zEoTRyjp9Nfec89" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Isi Google Form Pendataan
+            </a>
+            <a href="#rundown" class="btn btn-outline">Lihat Rundown</a>
+          </div>
+        </div>
+
+        <div class="hero-mascot">
+          <div class="mascot-glow"></div>
+          <img
+            src="assets/kepi-naik-ikan.png"
+            alt="Maskot Kepi naik ikan"
+            class="kepi-float"
+          />
+          <div class="mascot-caption">Halo, aku <strong>Kepi</strong>! Siap memandu pelayaranmu.</div>
+        </div>
+      </div>
+
+      <!-- Wave Divider -->
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+          <path d="M0,40 C240,95 480,0 720,45 C960,90 1200,10 1440,50 L1440,100 L0,100 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 2. RUNDOWN SECTION -->
+    <section id="rundown" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Jadwal Kegiatan</span>
+          <h2>Rundown Exposure 7.0</h2>
+          <p>Pilih hari pelaksanaan untuk melihat rincian waktu dan sesi kegiatan.</p>
+        </div>
+
+        <div class="tab-switch" role="tablist" aria-label="Pilih Hari Rundown">
+          <button class="tab-btn active" data-day="day1" role="tab" aria-selected="true" type="button">
+            Day 1 • Senin, 25 Jan 2027 (Ikhwan)
+          </button>
+          <button class="tab-btn" data-day="day2" role="tab" aria-selected="false" type="button">
+            Day 2 • Selasa, 26 Jan 2027 (Akhwat)
+          </button>
+        </div>
+
+        <div id="rundown-meta" class="rundown-meta"></div>
+        <div id="rundown-list" class="timeline"></div>
+      </div>
+    </section>
+
+    <!-- 3. ALUR PERSIAPAN & CAPTION TWIBBON -->
+    <section id="alur" class="section section-ocean-soft">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Persiapan Wajib</span>
+          <h2>Alur Persiapan & Twibbon</h2>
+          <p>Ikuti langkah-langkah berikut sebelum menghadiri rangkaian acara Exposure 7.0.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Follow Instagram</h3>
+            <p>
+              Wajib follow akun resmi
+              <a href="https://instagram.com/ikabeqisragenofficial" target="_blank" rel="noopener noreferrer">@ikabeqisragenofficial</a>
+              dan
+              <a href="https://instagram.com/exposure.fstbq" target="_blank" rel="noopener noreferrer">@exposure.fstbq</a>.
+            </p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Upload Twibbon</h3>
+            <p>Pasang foto terbaikmu pada frame Twibbon resmi lalu unggah ke Instagram dengan caption di bawah ini.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Isi Google Form</h3>
+            <p>
+              Lengkapi pendataan sesuai jenjang (Kelas 10 & 11: Talkshow, Kelas 12: FGD) melalui
+              <a href="https://forms.gle/96zEoTRyjp9Nfec89" target="_blank" rel="noopener noreferrer">formulir resmi</a>.
+            </p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">4</div>
+            <h3>Konfirmasi Panitia</h3>
+            <p>Pastikan sudah bergabung ke grup WhatsApp yang dibagikan dan konfirmasi jika ada kendala.</p>
+          </div>
+        </div>
+
+        <!-- Caption Twibbon Box -->
+        <div class="caption-card">
+          <div class="caption-header">
+            <div>
+              <h3>Caption Twibbon Resmi</h3>
+              <p>Ganti bagian di dalam tanda kurung <code>[...]</code> dengan data dirimu.</p>
+            </div>
+            <button id="copy-caption-btn" class="btn btn-primary" type="button">
+              Salin Caption
+            </button>
+          </div>
+          <pre id="twibbon-caption" class="caption-box"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. DAFTAR FAKULTAS PER UNIVERSITAS -->
+    <section id="kampus" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">26 Booth Universitas Hadir</span>
+          <h2>Daftar Fakultas per Universitas</h2>
+          <p>Klik kartu universitas untuk melihat daftar fakultas yang hadir berdasarkan sebaran alumni 2025–2026.</p>
+        </div>
+
+        <div class="campus-controls">
+          <div class="search-wrapper">
+            <span class="search-icon">🔍</span>
+            <input
+              type="text"
+              id="campus-search"
+              placeholder="Cari nama kampus atau fakultas (misal: UGM, Teknik, Kedokteran)..."
+              aria-label="Cari kampus atau fakultas"
+            />
+          </div>
+          <div class="filter-pills" role="group" aria-label="Filter Regional">
+            <button class="filter-btn active" data-region="ALL" type="button">Semua (26)</button>
+            <button class="filter-btn" data-region="Jabodetabek" type="button">Jabodetabek (6)</button>
+            <button class="filter-btn" data-region="Jateng & DIY" type="button">Jateng & DIY (11)</button>
+            <button class="filter-btn" data-region="Jatim" type="button">Jatim (9)</button>
+          </div>
+        </div>
+
+        <p id="campus-count" class="campus-count"></p>
+        <div id="campus-grid" class="campus-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. KETENTUAN PESERTA & ALUR PERIZINAN -->
+    <section id="aturan" class="section section-ocean-soft">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Guidebook Peserta</span>
+          <h2>Ketentuan & Alur Perizinan</h2>
+          <p>Mohon patuhi aturan berikut agar kegiatan berjalan tertib, nyaman, dan bermanfaat.</p>
+        </div>
+
+        <div class="rules-grid">
+          <div class="rule-card rule-do">
+            <h3>✅ Do's (Yang Harus Dilakukan)</h3>
+            <ul>
+              <li>Mengikuti seluruh rangkaian acara Exposure 7.0 sampai selesai.</li>
+              <li>Memakai seragam sesuai ketentuan yang telah ditetapkan.</li>
+              <li>Hadir tepat waktu dan duduk sesuai arahan panitia.</li>
+              <li>Menjaga ketertiban, kebersihan, sopan santun, dan tata krama selama acara.</li>
+              <li>Menghubungi panitia terdekat apabila izin ke toilet.</li>
+              <li>Membawa botol minum (tumbler) dan alat tulis pribadi.</li>
+            </ul>
+          </div>
+
+          <div class="rule-card rule-dont">
+            <h3>❌ Don'ts (Yang Dilarang)</h3>
+            <ul>
+              <li>Dilarang meninggalkan tempat acara tanpa izin panitia.</li>
+              <li>Dilarang membuat kerusuhan atau keributan yang mengganggu jalannya acara.</li>
+              <li>Dilarang memanfaatkan acara Exposure 7.0 untuk melanggar aturan pondok Pesantren Baitul Qur'an Sragen.</li>
+            </ul>
+          </div>
+
+          <div class="rule-card rule-permit">
+            <h3>📝 Alur Perizinan</h3>
+            <p>
+              Peserta yang tidak dapat hadir atau berhalangan wajib melakukan konfirmasi kepada <strong>ketua asrama</strong> dalam bentuk <strong>surat perizinan</strong>. Selanjutnya, ketua asrama akan menyampaikan surat tersebut kepada panitia sebelum acara dimulai.
+            </p>
+            <div class="permit-note">
+              <strong>Isi Surat Perizinan:</strong> Nama lengkap, kelas, asrama, alasan ketidakhadiran, dan waktu perizinan.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT PERSON -->
+    <section id="kontak" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Butuh Bantuan?</span>
+          <h2>Contact Person (CP) Panitia</h2>
+          <p>Ada pertanyaan soal Talkshow atau FGD? Langsung hubungi kakak panitia lewat WhatsApp.</p>
+        </div>
+
+        <div class="cp-layout">
+          <div class="cp-mascot-wrap">
+            <img
+              src="assets/kepi-bingung.png"
+              alt="Maskot Kepi bingung"
+              class="kepi-tilt"
+            />
+            <p>Masih bingung? Klik tombol WA di samping ya!</p>
+          </div>
+
+          <div id="cp-grid" class="cp-grid"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/ika-beqi.png" alt="Logo IKABEQI Sragen" class="footer-logo" />
+        <div>
+          <h3>Exposure 7.0 • IKABEQI Sragen</h3>
+          <p>Ikatan Keluarga Alumni Baitul Qur'an • Dk. Garut 04/01, Ds. Dawung, Kec. Sambirejo, Kab. Sragen, Jawa Tengah</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:exposurecampus@gmail.com">exposurecampus@gmail.com</a>
+        <a href="https://instagram.com/exposure.fstbq" target="_blank" rel="noopener noreferrer">@exposure.fstbq</a>
+        <a href="https://instagram.com/ikabeqisragenofficial" target="_blank" rel="noopener noreferrer">@ikabeqisragenofficial</a>
+      </div>
+      <p class="footer-copy">&copy; 2027 Exposure 7.0 — IKABEQI Sragen. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Audio Toggle Button -->
+  <button id="audio-toggle" class="audio-toggle" type="button" aria-label="Nyalakan atau matikan suara ombak" title="Suara Ombak">
+    <span id="audio-icon">🔇</span>
+  </button>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">Tersalin!</div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
