@@ -43,18 +43,20 @@ window.EXPOSURE_DATA = {
     }
   },
 
-  twibbonCaption: `🌊 [SET THE SAIL, RIDE THE WAVE] 🌊
+    twibbonCaption: `HOLA, FELLOW SAILORS❗ 🌊
 
-Assalamu'alaikum warahmatullahi wabarakatuh!
-Saya [Nama Lengkap] dari kelas [Kelas], siap berlayar dan menjelajahi dunia perkuliahan bersama Exposure 7.0!
+Hey there, I'm [Nama Lengkap], coming all the way from [Asal kelas]. 🐬✨
 
-Setiap perjalanan besar selalu dimulai dari persiapan yang matang. Di tengah ombak tantangan dan pilihan masa depan, Exposure 7.0 hadir menjadi kompas untuk mengenal lebih dekat berbagai kampus, fakultas, dan cerita nyata dari para alumni Baitul Qur'an Sragen.
+Ready to set sail, explore new horizons, and dive into a sea of endless possibilities? I'm excited to be part of this journey, meet new people, and discover more about the amazing world of campus life!
 
-Sampai jumpa di GOR Darul Aitam, 25–26 Januari 2027!
-Mari pasang layar dan arungi ombak menuju masa depan terbaik. 🚀
+Yuk, berlayar bersama, bertukar cerita, dan temukan berbagai peluang baru dalam perjalanan menuju masa depan!
+Let's sail, explore, and make waves together! ⛵⚓💙
 
-@ikabeqisragenofficial @exposure.fstbq
-#Exposure7 #SetTheSailRideTheWave #IKABEQISragen #ExpoKampusBQ`,
+#Exposure2027
+#Exposure7.0
+#SetTheSailRideTheWave
+#AwasOmbakkk
+#PejuangKampus,
 
   campuses: [
     // Jabodetabek (6)
