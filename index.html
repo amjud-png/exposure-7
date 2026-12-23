@@ -165,7 +165,7 @@
       </div>
     </section>
 
-    <!-- 3. ALUR PERSIAPAN & CAPTION TWIBBON -->
+    <!-- 3. ALUR PERSIAPAN, TWIBBON GENERATOR & CAPTION -->
     <section id="alur" class="section section-ocean-soft">
       <div class="container">
         <div class="section-header">
@@ -188,7 +188,7 @@
           <div class="step-card">
             <div class="step-num">2</div>
             <h3>Upload Twibbon</h3>
-            <p>Pasang foto terbaikmu pada frame Twibbon resmi lalu unggah ke Instagram dengan caption di bawah ini.</p>
+            <p>Pasang foto terbaikmu menggunakan generator Twibbon di bawah, simpan, lalu unggah ke Instagram.</p>
           </div>
           <div class="step-card">
             <div class="step-num">3</div>
@@ -205,6 +205,37 @@
           </div>
         </div>
 
+        <!-- Twibbon Generator Otomatis -->
+        <div class="twibbon-maker">
+          <div class="twibbon-preview-wrap">
+            <canvas id="twibbon-canvas" width="1080" height="1080" aria-label="Pratinjau Twibbon Exposure 7.0"></canvas>
+            <p class="twibbon-hint">Geser foto dengan jari/mouse & atur zoom di bawah</p>
+          </div>
+
+          <div class="twibbon-controls">
+            <h3>Buat Twibbon Otomatis</h3>
+            <p>Pilih fotomu, atur posisinya di belakang frame, lalu langsung simpan ke HP tanpa perlu aplikasi edit.</p>
+
+            <label for="twibbon-upload" class="btn btn-primary twibbon-upload-btn">
+              📷 Pilih Foto dari Galeri
+            </label>
+            <input type="file" id="twibbon-upload" accept="image/*" hidden />
+
+            <div class="control-group">
+              <label for="twibbon-zoom">Zoom Foto: <span id="zoom-value">100%</span></label>
+              <input type="range" id="twibbon-zoom" min="0.5" max="2.5" step="0.01" value="1" />
+            </div>
+
+            <div class="twibbon-actions">
+              <button id="twibbon-reset" class="btn btn-outline-dark" type="button">Reset Posisi</button>
+              <button id="twibbon-download" class="btn btn-primary" type="button" disabled>
+                Simpan Twibbon (.PNG)
+              </button>
+            </div>
+            <p id="twibbon-status" class="twibbon-status"></p>
+          </div>
+        </div>
+
         <!-- Caption Twibbon Box -->
         <div class="caption-card">
           <div class="caption-header">
@@ -212,14 +243,9 @@
               <h3>Caption Twibbon Resmi</h3>
               <p>Ganti bagian di dalam tanda kurung <code>[...]</code> dengan data dirimu.</p>
             </div>
-            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-              <a href="assets/twibbon.png" download="Twibbon-Exposure-7.0.png" class="btn btn-outline" style="color: var(--ocean-deep); border-color: var(--ocean-deep);">
-                Unduh Twibbon
-              </a>
-              <button id="copy-caption-btn" class="btn btn-primary" type="button">
-                Salin Caption
-              </button>
-            </div>
+            <button id="copy-caption-btn" class="btn btn-primary" type="button">
+              Salin Caption
+            </button>
           </div>
           <pre id="twibbon-caption" class="caption-box"></pre>
         </div>
