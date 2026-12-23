@@ -21,7 +21,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     audioCtx = new AudioContextClass();
 
-    // Create soft pink-ish noise buffer for gentle ocean waves
     const bufferSize = audioCtx.sampleRate * 4;
     const noiseBuffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
     const output = noiseBuffer.getChannelData(0);
@@ -41,7 +40,6 @@ document.addEventListener("DOMContentLoaded", () => {
     filter.type = "lowpass";
     filter.frequency.value = 420;
 
-    // Gentle wave volume modulation (LFO)
     const lfo = audioCtx.createOscillator();
     lfo.type = "sine";
     lfo.frequency.value = 0.12;
@@ -88,7 +86,7 @@ document.addEventListener("DOMContentLoaded", () => {
     try {
       initOceanSound();
     } catch (err) {
-      // Ignore if browser blocks audio
+      // Abaikan jika browser memblokir audio otomatis
     }
 
     setTimeout(() => {
@@ -272,4 +270,154 @@ document.addEventListener("DOMContentLoaded", () => {
     `
     )
     .join("");
+
+  // ================= 7. TWIBBON GENERATOR (HTML CANVAS) =================
+  const canvas = document.getElementById("twibbon-canvas");
+  if (canvas) {
+    const ctx = canvas.getContext("2d");
+    const uploadInput = document.getElementById("twibbon-upload");
+    const zoomSlider = document.getElementById("twibbon-zoom");
+    const zoomValue = document.getElementById("zoom-value");
+    const resetBtn = document.getElementById("twibbon-reset");
+    const downloadBtn = document.getElementById("twibbon-download");
+    const statusEl = document.getElementById("twibbon-status");
+
+    const frameImg = new Image();
+    frameImg.src = "assets/twibbon.png";
+
+    let userImg = null;
+    let imgX = 0;
+    let imgY = 0;
+    let baseScale = 1;
+    let zoom = 1;
+    let isDragging = false;
+    let startX = 0;
+    let startY = 0;
+
+    function drawTwibbon() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      ctx.fillStyle = "#e8f6fb";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      if (userImg) {
+        const scale = baseScale * zoom;
+        const drawW = userImg.width * scale;
+        const drawH = userImg.height * scale;
+        const drawX = (canvas.width - drawW) / 2 + imgX;
+        const drawY = (canvas.height - drawH) / 2 + imgY;
+        ctx.drawImage(userImg, drawX, drawY, drawW, drawH);
+      } else {
+        ctx.fillStyle = "#4b657d";
+        ctx.font = "600 34px Inter, sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText("Pilih foto kamu dulu", canvas.width / 2, canvas.height / 2);
+      }
+
+      if (frameImg.complete && frameImg.naturalWidth > 0) {
+        ctx.drawImage(frameImg, 0, 0, canvas.width, canvas.height);
+      }
+    }
+
+    frameImg.onload = () => {
+      canvas.width = frameImg.naturalWidth || 1080;
+      canvas.height = frameImg.naturalHeight || 1080;
+      drawTwibbon();
+    };
+
+    frameImg.onerror = () => {
+      statusEl.textContent = "Frame assets/twibbon.png belum ditemukan. Cek nama & folder di GitHub.";
+    };
+
+    uploadInput.addEventListener("change", (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const img = new Image();
+        img.onload = () => {
+          userImg = img;
+          baseScale = Math.max(canvas.width / img.width, canvas.height / img.height);
+          zoom = 1;
+          zoomSlider.value = "1";
+          zoomValue.textContent = "100%";
+          imgX = 0;
+          imgY = 0;
+          downloadBtn.disabled = false;
+          statusEl.textContent = "Foto berhasil dimuat! Geser & zoom sesuai keinginan.";
+          drawTwibbon();
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    });
+
+    zoomSlider.addEventListener("input", (e) => {
+      zoom = parseFloat(e.target.value);
+      zoomValue.textContent = `${Math.round(zoom * 100)}%`;
+      drawTwibbon();
+    });
+
+    resetBtn.addEventListener("click", () => {
+      if (!userImg) return;
+      imgX = 0;
+      imgY = 0;
+      zoom = 1;
+      zoomSlider.value = "1";
+      zoomValue.textContent = "100%";
+      drawTwibbon();
+    });
+
+    function getPointerPos(evt) {
+      const rect = canvas.getBoundingClientRect();
+      const clientX = evt.touches ? evt.touches[0].clientX : evt.clientX;
+      const clientY = evt.touches ? evt.touches[0].clientY : evt.clientY;
+      return {
+        x: (clientX - rect.left) * (canvas.width / rect.width),
+        y: (clientY - rect.top) * (canvas.height / rect.height)
+      };
+    }
+
+    function startDrag(evt) {
+      if (!userImg) return;
+      isDragging = true;
+      const pos = getPointerPos(evt);
+      startX = pos.x - imgX;
+      startY = pos.y - imgY;
+    }
+
+    function onDrag(evt) {
+      if (!isDragging || !userImg) return;
+      evt.preventDefault();
+      const pos = getPointerPos(evt);
+      imgX = pos.x - startX;
+      imgY = pos.y - startY;
+      drawTwibbon();
+    }
+
+    function endDrag() {
+      isDragging = false;
+    }
+
+    canvas.addEventListener("mousedown", startDrag);
+    window.addEventListener("mousemove", onDrag);
+    window.addEventListener("mouseup", endDrag);
+
+    canvas.addEventListener("touchstart", startDrag, { passive: false });
+    canvas.addEventListener("touchmove", onDrag, { passive: false });
+    canvas.addEventListener("touchend", endDrag);
+
+    downloadBtn.addEventListener("click", () => {
+      if (!userImg) return;
+      const dataUrl = canvas.toDataURL("image/png");
+      const link = document.createElement("a");
+      link.download = "Twibbon-Exposure-7.0.png";
+      link.href = dataUrl;
+      link.click();
+      statusEl.textContent = "Twibbon tersimpan! Lanjut salin caption di bawah lalu upload ke IG.";
+    });
+
+    drawTwibbon();
+  }
 });
