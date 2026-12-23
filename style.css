@@ -41,7 +41,6 @@ h1, h2, h3, .nav-brand, .expo-btn-label {
   letter-spacing: -0.02em;
 }
 
-
 .container {
   width: min(1140px, 92%);
   margin: 0 auto;
@@ -163,7 +162,7 @@ h1, h2, h3, .nav-brand, .expo-btn-label {
 
 .expo-btn-label {
   font-size: 1.35rem;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 0.14em;
   color: var(--sand-cream);
 }
@@ -260,7 +259,7 @@ h1, h2, h3, .nav-brand, .expo-btn-label {
   text-decoration: none;
   color: var(--ocean-deep);
   font-size: 1.2rem;
-  font-weight: 700;
+  font-weight: 800;
 }
 
 .nav-logo {
@@ -446,6 +445,12 @@ h1, h2, h3, .nav-brand, .expo-btn-label {
   border: 2px solid rgba(255, 255, 255, 0.65);
 }
 
+.btn-outline-dark {
+  background: transparent;
+  color: var(--ocean-deep);
+  border: 2px solid rgba(11, 60, 93, 0.28);
+}
+
 .hero-mascot {
   position: relative;
   text-align: center;
@@ -602,7 +607,7 @@ h1, h2, h3, .nav-brand, .expo-btn-label {
   color: var(--ink);
 }
 
-/* ================= STEPS & CAPTION ================= */
+/* ================= STEPS, TWIBBON MAKER & CAPTION ================= */
 .steps-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -645,6 +650,99 @@ h1, h2, h3, .nav-brand, .expo-btn-label {
 .step-card a {
   color: var(--ocean-bright);
   font-weight: 700;
+}
+
+/* Twibbon Generator */
+.twibbon-maker {
+  display: grid;
+  grid-template-columns: minmax(260px, 380px) 1fr;
+  gap: 28px;
+  align-items: center;
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(11, 60, 93, 0.1);
+  margin-bottom: 24px;
+}
+
+.twibbon-preview-wrap {
+  text-align: center;
+}
+
+#twibbon-canvas {
+  width: 100%;
+  max-width: 360px;
+  aspect-ratio: 1 / 1;
+  border-radius: 16px;
+  background: #e8f6fb;
+  border: 2px dashed rgba(11, 60, 93, 0.25);
+  cursor: grab;
+  touch-action: none;
+  display: block;
+  margin: 0 auto;
+}
+
+#twibbon-canvas:active {
+  cursor: grabbing;
+}
+
+.twibbon-hint {
+  margin-top: 8px;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.twibbon-controls h3 {
+  color: var(--ocean-deep);
+  margin-bottom: 6px;
+}
+
+.twibbon-controls > p {
+  font-size: 0.92rem;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.twibbon-upload-btn {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.control-group {
+  margin-bottom: 18px;
+}
+
+.control-group label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ocean-deep);
+  margin-bottom: 6px;
+}
+
+.control-group input[type="range"] {
+  width: 100%;
+  accent-color: var(--ocean-bright);
+}
+
+.twibbon-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+#twibbon-download:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.twibbon-status {
+  margin-top: 10px;
+  font-size: 0.84rem;
+  color: var(--ocean-mid);
+  font-weight: 600;
 }
 
 .caption-card {
@@ -1061,6 +1159,12 @@ h1, h2, h3, .nav-brand, .expo-btn-label {
 
   .steps-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 780px) {
+  .twibbon-maker {
+    grid-template-columns: 1fr;
   }
 }
 
