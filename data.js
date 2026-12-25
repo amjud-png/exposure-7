@@ -53,7 +53,7 @@ Yuk, berlayar bersama, bertukar cerita, dan temukan berbagai peluang baru dalam 
 Let's sail, explore, and make waves together! ⛵⚓💙
 
 #Exposure2027
-#Exposure7.0
+#Exposure7
 #SetTheSailRideTheWave
 #AwasOmbakkk
 #PejuangKampus`,
