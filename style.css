@@ -351,11 +351,12 @@ h1, h2, h3, .nav-brand, .expo-btn-label {
 }
 
 .hero-partner-logo {
-  height: 42px;
+  height: 78px;
+  width: auto;
   object-fit: contain;
-  background: rgba(255, 255, 255, 0.9);
-  padding: 4px 10px;
-  border-radius: 10px;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
 }
 
 .pill-tag {
@@ -1076,10 +1077,12 @@ h1, h2, h3, .nav-brand, .expo-btn-label {
 }
 
 .footer-logo {
-  height: 46px;
-  background: var(--white);
-  padding: 4px 10px;
-  border-radius: 10px;
+  height: 72px;
+  width: auto;
+  object-fit: contain;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
 }
 
 .footer-brand h3 {
