@@ -326,25 +326,25 @@ Let's sail, explore, and make waves together! ⛵⚓💙
 
   contacts: [
     {
-      division: "Divisi Talkshow (Kelas 10 & 11) Ikhwan",
+      division: "Divisi Talkshow (Kelas 10 & 11 Ikhwan)",
       name: "Kak Haryoso",
       phoneLabel: "+62 821-2513-4071",
       waUrl: "https://wa.me/6282125134071?text=Assalamu%27alaikum%20Kak%20Haryoso%2C%20saya%20ingin%20bertanya%20seputar%20sesi%20Talkshow%20Exposure%207.0."
     },
     {
-      division: "Divisi Talkshow (Kelas 10 & 11) Akhwat",
+      division: "Divisi Talkshow (Kelas 10 & 11 Akhwat)",
       name: "Kak Ichak",
       phoneLabel: "+62 851-7329-0173",
       waUrl: "https://wa.me/6285173290173?text=Assalamu%27alaikum%20Kak%20Ichak%2C%20saya%20ingin%20bertanya%20seputar%20sesi%20Talkshow%20Exposure%207.0."
     },
     {
-      division: "Divisi FGD (Kelas 12)",
+      division: "Divisi FGD (Kelas 12 Ikhwan)",
       name: "Kak Amjad",
       phoneLabel: "+62 812-4970-0064",
       waUrl: "https://wa.me/6281249700064?text=Assalamu%27alaikum%20Kak%20Amjad%2C%20saya%20ingin%20bertanya%20seputar%20sesi%20FGD%20Exposure%207.0."
     },
     {
-      division: "Divisi FGD (Kelas 12)",
+      division: "Divisi FGD (Kelas 12 Akhwat)",
       name: "Kak Aul",
       phoneLabel: "+62 812-2941-6530",
       waUrl: "https://wa.me/6281229416530?text=Assalamu%27alaikum%20Kak%20Aul%2C%20saya%20ingin%20bertanya%20seputar%20sesi%20FGD%20Exposure%207.0."
