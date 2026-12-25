@@ -328,26 +328,38 @@ Let's sail, explore, and make waves together! ⛵⚓💙
     {
       division: "Divisi Talkshow (Kelas 10 & 11)",
       name: "Kak Haryoso",
-      phoneLabel: "Silakan sesuaikan nomor di data.js",
-      waUrl: "https://wa.me/628XXXXXXXXXX?text=Assalamu%27alaikum%20Kak%20Haryoso%2C%20saya%20ingin%20bertanya%20seputar%20sesi%20Talkshow%20Exposure%207.0."
+      phoneLabel: "Talkshow Ikhwan",
+      waUrl: "https://wa.me/6282125134071?text=Assalamu%27alaikum%20Kak%20Haryoso%2C%20saya%20ingin%20bertanya%20seputar%20sesi%20Talkshow%20Exposure%207.0."
     },
     {
       division: "Divisi Talkshow (Kelas 10 & 11)",
       name: "Kak Ichak",
-      phoneLabel: "Silakan sesuaikan nomor di data.js",
-      waUrl: "https://wa.me/628XXXXXXXXXX?text=Assalamu%27alaikum%20Kak%20Ichak%2C%20saya%20ingin%20bertanya%20seputar%20sesi%20Talkshow%20Exposure%207.0."
+      phoneLabel: "Talkshow Akhwat",
+      waUrl: "https://wa.me/6285173290173?text=Assalamu%27alaikum%20Kak%20Ichak%2C%20saya%20ingin%20bertanya%20seputar%20sesi%20Talkshow%20Exposure%207.0."
     },
     {
       division: "Divisi FGD (Kelas 12)",
       name: "Kak Amjad",
-      phoneLabel: "Silakan sesuaikan nomor di data.js",
-      waUrl: "https://wa.me/628XXXXXXXXXX?text=Assalamu%27alaikum%20Kak%20Amjad%2C%20saya%20ingin%20bertanya%20seputar%20sesi%20FGD%20Exposure%207.0."
+      phoneLabel: "FGD Ikhwan",
+      waUrl: "https://wa.me/6281249700064?text=Assalamu%27alaikum%20Kak%20Amjad%2C%20saya%20ingin%20bertanya%20seputar%20sesi%20FGD%20Exposure%207.0."
     },
     {
       division: "Divisi FGD (Kelas 12)",
       name: "Kak Aul",
-      phoneLabel: "Silakan sesuaikan nomor di data.js",
-      waUrl: "https://wa.me/628XXXXXXXXXX?text=Assalamu%27alaikum%20Kak%20Aul%2C%20saya%20ingin%20bertanya%20seputar%20sesi%20FGD%20Exposure%207.0."
+      phoneLabel: "FGD Akhwat",
+      waUrl: "https://wa.me/6281229416530?text=Assalamu%27alaikum%20Kak%20Aul%2C%20saya%20ingin%20bertanya%20seputar%20sesi%20FGD%20Exposure%207.0."
+    },
+    {
+      division: "Perizinan & Teknis (Akhwat)",
+      name: "Kak Aies",
+      phoneLabel: "+62 857-5589-2526",
+      waUrl: "https://wa.me/6285755892526?text=Assalamu%27alaikum%20Kak%20Aies%2C%20saya%20ingin%20konfirmasi%20seputar%20perizinan%2Fteknis%20Akhwat%20Exposure%207.0."
+    },
+    {
+      division: "Perizinan & Teknis (Ikhwan)",
+      name: "Kak Ravva",
+      phoneLabel: "+62 812-3493-5758",
+      waUrl: "https://wa.me/6281234935758?text=Assalamu%27alaikum%20Kak%20Ravva%2C%20saya%20ingin%20konfirmasi%20seputar%20perizinan%2Fteknis%20Ikhwan%20Exposure%207.0."
     }
   ]
 };
