@@ -1,7 +1,7 @@
 window.EXPOSURE_DATA = {
   rundown: {
     day1: {
-      meta: "Senin, 25 Januari 2027 • 07.15 – 15.00 WIB • GOR Darul Aitam & Ruang Kelas (Peserta Ikhwan)",
+      meta: "Senin, 25 Januari 2027 • 07.15 – 15.00 WIB • GOR Darul Aitam & Ruang Kelas (Ikhwan & Akhwat s.d. 09.45 WIB, lanjut Ikhwan)",
       items: [
         { time: "07.15 – 07.30", title: "Registrasi Peserta" },
         { time: "07.30 – 07.40", title: "MC dan Pembukaan" },
@@ -53,7 +53,7 @@ Yuk, berlayar bersama, bertukar cerita, dan temukan berbagai peluang baru dalam 
 Let's sail, explore, and make waves together! ⛵⚓💙
 
 #Exposure2027
-#Exposure7
+#Exposure7.0
 #SetTheSailRideTheWave
 #AwasOmbakkk
 #PejuangKampus`,
@@ -324,7 +324,7 @@ Let's sail, explore, and make waves together! ⛵⚓💙
     }
   ],
 
-  contacts: [
+   contacts: [
     {
       division: "Divisi Talkshow (Kelas 10 & 11 Ikhwan)",
       name: "Kak Haryoso",
